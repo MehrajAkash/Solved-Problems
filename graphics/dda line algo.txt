@@ -41,7 +41,7 @@ void display(void)
     }
     else
     {
-        m = (float)dy / dx;
+        m = (float)dy / dx; 
         if (dy > 0)
         {
             while (j <= y2)
